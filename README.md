@@ -6,7 +6,7 @@ HostelCare is a full-stack web application designed to simplify hostel complaint
 
 Developed as an Activity Based Learning (ABL) project for Software Engineering and Project Management (SPM) at **Siddaganga Institute of Technology (SIT), Tumakuru**.
 
-**Project Repository:** [GitHub – HostelCare](https://github.com/Aksingh2004coder/Hostelcare-main)
+**Project Repository:** [GitHub – HostelCare](https://github.com/Aksingh2004coder/my_hostelcare)
 
 ---
 
@@ -76,7 +76,7 @@ Developed as an Activity Based Learning (ABL) project for Software Engineering a
 
 ---
 
-## 3. Project Architecture Entire Explaination
+## 3. Project Structure
 
 ```text
 HostelCare/
@@ -149,8 +149,8 @@ Install the following before running the project:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Aksingh2004coder/Hostelcare-main.git
-cd Hostelcare-main
+git clone https://github.com/Aksingh2004coder/my_hostelcare.git
+cd my_hostelcare
 ```
 
 ### Step 2: Backend Setup
@@ -258,7 +258,12 @@ npm run dev
 Frontend URL:
 
 `http://localhost:5173`
-VITE_API_BASE_URL=http://localhost:5000/api
+
+The frontend uses the Vite development proxy for `/api` by default, so `frontend/.env` can remain as copied from `.env.example`. For a deployed backend, set `VITE_API_URL` to its API base URL, for example:
+
+```env
+VITE_API_URL=https://your-backend.example.com/api
+```
 
 ### Admin panel and announcements
 
@@ -435,7 +440,7 @@ Never publish database credentials, JWT secrets, private tokens, or real user in
 
 Repository:
 
-https://github.com/Aksingh2004coder/Hostelcare-main
+https://github.com/Aksingh2004coder/my_hostelcare
 
 ### Basic Git Workflow
 
@@ -449,9 +454,18 @@ git add .
 # Commit changes
 git commit -m "Describe your changes"
 
+# Check the configured remote
+git remote -v
 
-# Push changes
-git push origin main
+# If origin exists but points to the wrong repository, update it:
+git remote set-url origin https://github.com/Aksingh2004coder/my_hostelcare.git
+
+# If no origin exists, add it instead of running set-url:
+# git remote add origin https://github.com/Aksingh2004coder/my_hostelcare.git
+
+# Push the main branch and set its upstream
+git push -u origin main
+
 ```
 
 For new features, use separate feature branches and create Pull Requests according to the guidelines in `CONTRIBUTING.md`.
@@ -512,11 +526,3 @@ A formal open-source license can be added when the project maintainers decide on
 ---
 
 **HostelCare – Report. Track. Resolve.**
-yashika_update
-Final Commit
-
-.
- main
-#   m y _ h o s t e l c a r e  
- #   m y _ h o s t e l c a r e  
- 
